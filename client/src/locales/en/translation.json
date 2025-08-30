@@ -1275,4 +1275,9 @@
   "com_ui_mcp_configure_server": "Configure {{0}}",
   "com_ui_mcp_configure_server_description": "Configure custom variables for {{0}}",
   "com_user_message": "You"
+  ,
+  "com_ui_conversation_cost": "Conversation cost",
+  "com_ui_last_updated": "Last updated",
+  "com_ui_primary_model": "Model",
+  "com_ui_total_tokens": "Tokens"
 }
